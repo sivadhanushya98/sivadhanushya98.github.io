@@ -1,0 +1,139 @@
+primary_name: "Sivadhanushya Prabakar"
+secondary_name: ""
+navbar_name: "Sivadhanushya Prabakar"
+meta_description: "Sivadhanushya Prabakar works on empirical AI safety: evaluating memory failures, hallucination and unreliable behaviour in long-horizon language-model agents."
+
+positions:
+- name: AI Safety Researcher
+- name: SPAR Fellow, Fall 2026
+
+email: "sivadhanushya983@gmail.com"
+cv_link: /assets/files/Sivadhanushya_CV.pdf
+github: sivadhanushya98
+linkedin: sivadhanushya-p-94019527b
+gscholar: xPo7pBAAAAAJ
+# twitter: your ID, without the '@'
+# orcid: 0000-0000-0000-0000
+
+short_bio_text_justify: false
+short_bio: >-
+  <p>
+    I'm an <b>AI safety researcher</b> interested in <b>how language-model agents fail</b> and how we can detect those failures. I'm particularly interested in the gap between behaviour that appears reliable and behaviour that actually is. I see evaluation as fundamental to alignment: we can't fix what we can't measure.
+  </p>
+  <p>
+    My research so far has focused on <b>long-horizon memory</b>: where retrieval breaks down, whether agents really forget older information, when they confabulate, and whether rejecting a claim from shared memory reflects genuine verification or simple abstention. This work has led to <b>four workshop papers at ICML and NeurIPS 2026</b>, three of them sole-authored.
+  </p>
+  <p>
+    I was a <b>Fall 2026 <a href="https://sparai.org" target="_blank">SPAR</a> fellow</b>, where I worked with Marc Kaufmann (ETH Zurich) and Justin Shenk on how temporal representations emerge during model training and how they relate to short- and long-horizon behaviour. I also work at <b>EY GDS</b> as a Data &amp; AI consultant and hold a B.Tech. in Computer Science and Engineering from <b>Vellore Institute of Technology</b>.
+  </p>
+  <p>
+    My research interests include AI safety and alignment, agent evaluations, hallucinations, and long-horizon memory and retrieval. Recently, I've been exploring <b>AI control</b> and <b>deceptive alignment</b>, particularly how to detect and contain misaligned behaviour in agents over extended tasks.
+  </p>
+  <p>
+    I'm always happy to connect, discuss research ideas or explore collaborations. I'm also open to <b>research internship</b> opportunities. For any queries, feel free to email me at sivadhanushya983(at)gmail.com.
+  </p>
+# To change the photo, replace assets/images/photos/portrait.jpg
+portrait_url: /assets/images/photos/portrait.jpg
+portrait_caption: ""
+
+# `logo` is optional for every entry below; without it, the `icon` (Font Awesome) is shown.
+education:
+- name: Vellore Institute of Technology, Chennai
+  logo: /assets/images/logos/vit.png
+  logo_height: 80px
+  icon: fas fa-graduation-cap
+  position: B.Tech in Computer Science and Engineering
+  date: Sep. 2022 - Aug. 2026
+
+programs:
+- name: CEA AI Safety Career Bootcamp
+  logo: /assets/images/logos/cea-stacked.png
+  logo_height: 68px
+  icon: fas fa-compass
+  position: Priority admit, Centre for Effective Altruism
+  date: Feb. 2027
+- name: SPAR (Supervised Program for Alignment Research)
+  logo: /assets/images/logos/spar.png
+  icon: fas fa-flask
+  position: Research Fellow
+  date: Fall 2026
+- name: Swiss AI Safety Days, ETH Zurich
+  logo: /assets/images/logos/swiss-stacked.png
+  logo_height: 72px
+  icon: fas fa-comments
+  position: Selected by application to attend
+  date: Nov. 2026
+- name: Google DeepMind APAC Research Symposium
+  logo: /assets/images/logos/gdm-stacked.png
+  logo_height: 68px
+  icon: fas fa-users
+  position: Selected participant, one of 150 students from across India
+  date: Oct. 2026
+- name: BlueDot Impact
+  logo: /assets/images/logos/bluedot-stacked.png
+  logo_height: 68px
+  icon: fas fa-book-open
+  position: Technical AI Safety Intensive Cohort
+  date: Sep. 2026
+
+experience:
+- name: EY Global Delivery Services
+  logo: /assets/images/logos/ey.png
+  icon: fas fa-briefcase
+  position: Technology Consultant, Data &amp; AI
+  date: Aug. 2026 - present
+- name: EY Global Delivery Services
+  logo: /assets/images/logos/ey.png
+  icon: fas fa-briefcase
+  position: Technology Consultant Intern, Data &amp; AI
+  date: Feb. 2026 - May 2026
+- name: Anunta Technologies
+  logo: /assets/images/logos/anunta.png
+  icon: fas fa-briefcase
+  position: Software Engineer Intern
+  date: Jun. 2025 - Jul. 2025
+- name: PreludeSys (now LevelShift)
+  logo: /assets/images/logos/levelshift.png
+  position: Software Engineer Intern
+  date: Jun. 2024 - Jul. 2024
+
+awards:
+- name: AIP Scholar, Grace Hopper Celebration India (GHCI) 2027 Scholarship
+  logo: /assets/images/logos/anitab.png
+  date: 2026
+- name: Top 15 nationally, BNY Code Divas (25,000+ participants)
+  logo: /assets/images/logos/bny.png
+  date: 2026
+- name: Millennium Fellow, United Nations Academic Impact (top 4% of 60,000+ applicants)
+  logo: /assets/images/logos/millennium.png
+  date: 2025
+- name: Semi-finalist, Flipkart GRiD 7.0 (300,000+ participants)
+  logo: /assets/images/logos/flipkart.png
+  date: 2025
+
+service:
+- name: NeurIPS
+  tag: NeurIPS
+  logo: /assets/images/logos/neurips.png
+  position: Reviewer
+  detail: WiML Workshop at NeurIPS 2026
+- name: NeurIPS
+  tag: NeurIPS
+  logo: /assets/images/logos/neurips.png
+  position: Reviewer
+  detail: DiffuLM Workshop at NeurIPS 2026
+- name: ICML
+  tag: ICML
+  logo: /assets/images/logos/icml.png
+  position: Reviewer
+  detail: FAGEN Workshop at ICML 2026
+- name: ICML
+  tag: ICML
+  logo: /assets/images/logos/icml.png
+  position: Reviewer
+  detail: AI4Math Workshop at ICML 2026
+- name: ICML
+  tag: ICML
+  logo: /assets/images/logos/icml.png
+  position: Reviewer
+  detail: DL4C Workshop at ICML 2026

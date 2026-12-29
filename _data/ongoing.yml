@@ -1,0 +1,7 @@
+- title: "Counterfactual Temporal Auditing (CTA)"
+  description: >-
+    Work on AI control increasingly hands a monitor evidence about what an agent might do next.
+    I test how far its judgement can be trusted: LLM safety monitors see futures from a controlled simulator,
+    and I check their risk estimates against both that evidence and the underlying risk.
+    Monitors can miss risks that are plainly in front of them, and how they read a rule matters,
+    so their estimates need auditing before oversight depends on them.
